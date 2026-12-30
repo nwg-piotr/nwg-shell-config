@@ -517,7 +517,7 @@ def applications_tab(settings, voc, warn):
     entry_terminal.set_property("halign", Gtk.Align.START)
     entry_terminal.connect("changed", set_from_entry, settings, "terminal")
     if not settings["terminal"]:
-        for cmd in ["foot", "alacritty", "kitty", "gnome-terminal", "sakura", "wterm"]:
+        for cmd in ["foot", "alacritty", "kitty", "gnome-terminal", "sakura", "wterm", "witty"]:
             if is_command(cmd):
                 entry_terminal.set_text(cmd)
                 break
